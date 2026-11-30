@@ -1,6 +1,3 @@
-<!-- WS_STATIC_START adapter=rules-v2 inputs=0dff9d417ad734c630ee0fd0b600901d3e072675937dcdc4f81551a1a83719e6 -->
-<!-- Generated file: do not edit by hand. These rules are maintained in the owner's rule source and re-rendered here. -->
-
 ## Production reservation
 
 The single definition of the production reservation. Other tiers, skills and gates point here.
@@ -14,11 +11,10 @@ The single definition of the production reservation. Other tiers, skills and gat
 # Account-wide GitHub defaults — Agent Guidelines
 
 > **Repository Archetype**: `config` (the account's `.github` repository)
-> **Rule Carrier**: `AGENTS.md` is generated. Do not edit it by hand.
+> **Rule Carrier**: This repository owns `AGENTS.md` directly.
 
 This repository holds community-health defaults, currently the issue templates under `.github/ISSUE_TEMPLATE/`, which GitHub applies to every repository of this account that has no templates of its own.
 
 - A change here changes the default for every such repository at once. State in the PR which repositories inherit the change, and check that none of them depends on the behavior being removed.
 - A repository that needs different behavior adds its own templates; do not special-case a single repository here.
 - Templates are public in every inheriting public repository: no private names, paths, or contacts.
-<!-- WS_STATIC_END -->
